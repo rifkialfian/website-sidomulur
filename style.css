@@ -45,7 +45,7 @@ a { color: inherit; }
 
 /* Hero */
 .hero { position: relative; min-height: min(620px, 72vh); display: flex; align-items: center; color: #fff; overflow: hidden; }
-.hero-bg { position: absolute; inset: 0; background-size: cover; background-position: center 40%; filter: saturate(1.25) brightness(1.05); }
+.hero-bg { position: absolute; inset: 0; background-image: url('images/keramik-dinding-display.jpg'); background-size: cover; background-position: center 40%; filter: saturate(1.25) brightness(1.05); }
 .hero-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, rgba(20,22,26,.88) 0%, rgba(20,22,26,.55) 45%, rgba(20,22,26,.08) 100%); }
 .hero h1, .hero p { text-shadow: 0 2px 12px rgba(0,0,0,.45); }
 .hero-content { position: relative; padding: 4rem 0; }

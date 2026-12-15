@@ -25,7 +25,7 @@
   <link rel="stylesheet" href="style.css">
 
   <!-- Vercel Web Analytics -->
-  <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+  <script defer src="analytics.js"></script>
   <script defer src="/_vercel/insights/script.js"></script>
 
   <!-- Data bisnis untuk Google (Local SEO) -->
@@ -85,7 +85,7 @@
 
   <!-- HERO -->
   <section class="hero">
-    <div class="hero-bg" style="background-image:url('images/keramik-dinding-display.jpg')"></div>
+    <div class="hero-bg"></div>
     <div class="container hero-content">
       <span class="tag">Mojowarno, Jombang · Buka Setiap Hari 07.00–17.00</span>
       <h1>Pusat Keramik Murah &amp; Bahan Bangunan Lengkap di Jombang</h1>
@@ -270,24 +270,6 @@
 
   <div class="lightbox" hidden><button aria-label="Tutup">×</button><img alt=""></div>
 
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    const toggle = document.querySelector('.nav-toggle');
-    const links = document.querySelector('.nav-links');
-    toggle.addEventListener('click', () => {
-      const open = links.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', open);
-    });
-    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
-
-    const lb = document.querySelector('.lightbox');
-    const lbImg = lb.querySelector('img');
-    document.querySelectorAll('.gallery img, .bento img, .card img').forEach(img => {
-      img.addEventListener('click', () => { lbImg.src = img.src; lbImg.alt = img.alt; lb.hidden = false; });
-    });
-    lb.addEventListener('click', e => { if (e.target !== lbImg) lb.hidden = true; });
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.hidden = true; });
-  </script>
+  <script defer src="site.js"></script>
 </body>
 </html>
